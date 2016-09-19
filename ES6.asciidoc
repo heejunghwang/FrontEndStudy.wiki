@@ -15,9 +15,9 @@
 == 8. 강화된 object properties
 == 9. {x,y}, {[''+''] : aaaa}, obj = { foo(a,b) {}}...
 == 10. 배열 매칭
-var [a,b] = [b,a], 
+* var [a,b] = [b,a], +
 == 11. 객체 매칭
-var {op, lhs, rhs} = aaa;
+* var {op, lhs, rhs} = aaa; +
 == 12.modules
 == 13. export, import 등등
 == 14. class
