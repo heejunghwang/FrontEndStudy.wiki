@@ -1,0 +1,7 @@
+= ES6 관련 링크들
+
+* https://jsfeatures.in/
+* https://github.com/rse/es6-features
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript
+* http://es6-features.org/
+* https://github.com/ES678/Exploring-ES6
