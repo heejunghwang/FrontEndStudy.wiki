@@ -1,13 +1,10 @@
-==1주차+
+==1주차 +
 
-1. const,let vs var+
-
+1. const,let vs var
 2. scoping
-
 3. arrow 표기법
-
-4. 확장 파마리터 +
-5. deault 파라미터+
+4. 확장 파마리터
+5. deault 파라미터
 6. Rest 파라미터(...)
 7. Template
 8. 강화된 object properties
