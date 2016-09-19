@@ -3,7 +3,8 @@
 == 1. const, let vs var
 
 [TIP]
-Javascript Hoisting
+Javascript Hoisting : 자바스크립트에서는 var 선언문 전에 변수를 사용해도 이미 선언된 것으로 간주한다.
+이런 동작 방식을 "호이스팅"(hoisting)이라고 한다.
 
 == 2. scoping
 
