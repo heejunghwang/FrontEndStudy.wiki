@@ -3,7 +3,7 @@
 == 1. const, let vs var
 
 [TIP] 
-Javascript Hoisting
+[ Javascript Hoisting ] +
 후선언된 변수나, 함수들이 해당 Scope에서 최상위에 위치하는 현상 +
 자바스크립트에서는 var 선언문 전에 변수를 사용해도 이미 선언된 것으로 간주한다. +
 이런 동작 방식을 "호이스팅"(hoisting)이라고 한다. +
@@ -60,7 +60,21 @@ function func() {
 
 == 3. arrow 표기법
 
-== 4. 확장 파라미터
+== 4. 전개 연산자(Spread operator)
+* 배열을 함수의 인수로 사용하고 싶은 경우
+* Function.prototype.apply 보완한 기능
+- Function.prototype.apply 예
+[source,javascript]
+function myFunction(x, y, z) { }
+var args = [0, 1, 2];
+myFunction.apply(null, args);
+- 전개 연산자(Spread operator) 사용 예
+[source,javascript]
+function myFunction(x, y, z) { }
+var args = [0, 1, 2];
+myFunction(...args);
+
+*** 참조 사이트 : https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Operators/Spread_operator
 
 == 5. default 파라미터
 
