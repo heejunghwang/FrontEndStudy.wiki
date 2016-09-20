@@ -47,7 +47,7 @@ function func() {
     if (true) {
        var tmp = 123;
     }
-       console.log(tmp); // 123
+    console.log(tmp); // 123
 }
 * const, let : 블록내에서만 살아있음 (block-scoped)
 [source,javascript]
