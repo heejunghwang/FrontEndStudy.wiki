@@ -12,7 +12,7 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript
 * es 버전별 특징 +
 https://jsfeatures.in/
 
-* es6-features (es6- 특징) - 영문 +
+* es6-features (es6- 특징) +
 https://github.com/rse/es6-features
 
 * Exploring ES6 번역본 +
