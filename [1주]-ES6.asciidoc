@@ -163,16 +163,18 @@ a total of ${card.amount * card.unitprice} bucks?`
 * Raw String Access
 
 == 8. 강화된 object properties
-== 9. {x,y}, {[''+''] : aaaa}, obj = { foo(a,b) {}}...
-== 10. 배열 매칭
+
+== 9. 배열 매칭
 [source,javascript]
 var [a,b] = [b,a]
 
 
-== 11. 객체 매칭
+== 10. 객체 매칭
 [source,javascript]
 var {op, lhs, rhs} = aaa; +
 
-== 12.modules
-== 13. export, import 등등
-== 14. class
+== 11.modules
+== 12. export, import 등등
+== 13. class
+
+== ??? {x,y}, {[''+''] : aaaa}, obj = { foo(a,b) {}}...
