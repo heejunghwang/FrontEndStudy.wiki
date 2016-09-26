@@ -1,0 +1,16 @@
+* ECMAScript는 객체 기반임. (object-based)
+
+* object란?
+- 프로퍼티들(properties)과 값(attributes)의 모임
+
+* property란?
+- 다른 object, primitive values, function을 담고있는 컨테이너(container)
+
+* 내장된 객체(built-in objects)
+- Object, Function, Boolean, Symbol, various Error objects가 있음 +
+- Object +
+   1) 숫자변환 : Math, Number, Date +
+   2) 텍스트변환 : String, RegExp +
+   3) 배열 : Array +
+   4) Key가 있는 콜렉션(Collection) : Map, Set +
+   5) JSON 객체,  ArrayBuffer, DataView 지원
