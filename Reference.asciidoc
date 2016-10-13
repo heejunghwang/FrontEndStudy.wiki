@@ -17,3 +17,9 @@ https://github.com/rse/es6-features
 
 * Exploring ES6 번역본 +
 https://github.com/ES678/Exploring-ES6
+
+
+===========================================
+
+* Ajax 테스트
+http://alik.info/p/4
